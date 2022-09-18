@@ -42,7 +42,7 @@
 - Different sections (sports - nearby teams, festive events, education, entertainment, volunteering, ...)
 - Implementation of an account system, but people may still navigate as guests
 
-### Ideas to stand out
+### Ideas to Stand Out
 - UI/UX Design, interactivity, creating a web application rather than a website
 - Providing services directly through the application instead of linking to forms, emails, or phone numbers
 - Feature for donating clothes, sanitary products, money, and sports equipment with a pick-up service to collect donations
