@@ -1,3 +1,5 @@
+# Documentation
+[Phase 1 ](https://docs.google.com/document/d/1qmviG5JGYODUZ1Hf238kwG6dcZ57sZ7z/edit#)
 # Meeting 1 - Sep 16th, 2022 `2:00 PM - 2:50 PM`
 ## Attendees
 * Seina Assadian
